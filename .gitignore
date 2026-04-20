@@ -1,0 +1,26 @@
+# ── Web ───────────────────────────────────────────────────────────────────────
+web/node_modules/
+web/dist/
+web/.env
+web/.env.local
+web/.env.*.local
+
+# ── iOS ───────────────────────────────────────────────────────────────────────
+ios/CoffeeFinder/CoffeeFinder/Config.swift
+ios/CoffeeFinder/*.xcodeproj/
+ios/CoffeeFinder/.build/
+ios/CoffeeFinder/DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcworkspace/xcshareddata/swiftpm/
+*.resolved
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+**/.DS_Store
+
+# ── Editors ───────────────────────────────────────────────────────────────────
+.vscode/
+*.swp
+*.swo

@@ -1,0 +1,5 @@
+// Copy this file to Config.swift and add your Mapbox public token.
+// Config.swift is gitignored — never commit your token.
+enum Config {
+    static let mapboxToken = "pk.YOUR_MAPBOX_PUBLIC_TOKEN_HERE"
+}

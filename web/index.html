@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SF Coffee Finder</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <!-- Sidebar -->
+      <aside id="sidebar">
+        <div id="sidebar-header">
+          <div id="logo">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <circle cx="10" cy="10" r="9" stroke="#6F4E37" stroke-width="2" />
+              <path
+                d="M6 10.5C6.5 8 8 7 10 7C12 7 13.5 8 14 10.5"
+                stroke="#6F4E37"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+              <circle cx="10" cy="13" r="1.5" fill="#6F4E37" />
+            </svg>
+            <span>SF Coffee Finder</span>
+          </div>
+          <div id="count"></div>
+        </div>
+
+        <div id="search-wrapper">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <circle cx="6.5" cy="6.5" r="5" stroke="#999" stroke-width="1.5" />
+            <path d="M10.5 10.5L14 14" stroke="#999" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+          <input
+            id="search"
+            type="text"
+            placeholder="Search by name or neighborhood…"
+            autocomplete="off"
+          />
+        </div>
+
+        <div id="listings"></div>
+
+        <div id="sidebar-footer">
+          <span>Data sourced from Mapbox Search API</span>
+        </div>
+      </aside>
+
+      <!-- Map -->
+      <div id="map"></div>
+
+      <!-- Directions banner -->
+      <div id="directions-banner" style="display: none"></div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

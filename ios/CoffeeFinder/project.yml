@@ -1,0 +1,31 @@
+name: CoffeeFinder
+options:
+  bundleIdPrefix: com.mapbox
+  deploymentTarget:
+    iOS: "16.0"
+
+packages:
+  MapboxMaps:
+    url: https://github.com/mapbox/mapbox-maps-ios
+    from: 11.0.0
+
+targets:
+  CoffeeFinder:
+    type: application
+    platform: iOS
+    sources:
+      - CoffeeFinder
+    info:
+      path: CoffeeFinder/Info.plist
+      properties:
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    dependencies:
+      - package: MapboxMaps
+    settings:
+      base:
+        SWIFT_VERSION: "5.9"
+        PRODUCT_BUNDLE_IDENTIFIER: com.mapbox.CoffeeFinder
